@@ -1,20 +1,20 @@
 {
-  "name": "gst",
-  "package": "gst",
-  "version": "1.0.0",
-  "title": "مكتبة gst — مكتبة gst للغة APL للغة APL",
-  "description": "مكتبة gst للغة APL. كلمات عربية للغة APL تلف حزمة gst.",
-  "entry": "gst_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gst"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gst"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gst"
+ "name": "gst",
+ "package": "gst",
+ "version": "1.0.0",
+ "title": "مكتبة gst للغة APL",
+ "description": "مكتبة gst للغة APL. كلمات عربية للغة APL تلف حزمة gst.",
+ "entry": "gst_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gst"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gst"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gst"
 }
