@@ -3,7 +3,7 @@
  "package": "gst",
  "version": "1.0.0",
  "title": "مكتبة gst للغة APL",
- "description": "مكتبة gst للغة APL. كلمات عربية للغة APL تلف حزمة gst.",
+ "description": "أداة حالة Git السريعة بأسماء عربية: تحليل النطاقات وفتح المحرّر.",
  "entry": "gst_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
