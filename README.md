@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gst للغة APL
 
 مكتبة gst للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gst`.
